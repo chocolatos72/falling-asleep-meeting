@@ -7,9 +7,10 @@ or /output when that variable is not set.
 
 import os
 
-# Caught dozing, the speaker blames the meeting itself: they
-# were not asleep, only buffering while the same slide loaded
-# for the ninth time. 92 characters, inside the 1-160 gate.
+# Caught dozing, the speaker blames the meeting itself: not
+# asleep, just buffering while the same slide loaded for the
+# ninth time. The tech metaphor keeps it clean and blurt-able.
+# 92 characters, inside the 1-160 gate.
 LINE = (
     "I wasn't asleep; I was buffering while the meeting "
     "loaded the same slide for the ninth time."
